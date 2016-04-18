@@ -5,7 +5,7 @@ Routes are defined as a hash map where the keys are route identifiers and the va
 (def routes {:home {:ui Home}}
 ```
 
-Routes can have nested routes. Say you want to include a navigation bar for many components. Rather than render the navbar in every component's render function, make the navbar a parent route.
+Routes can have nested routes. Say you want to include a navigation bar for many components. Rather than render the navbar in every component's render function, make the navbar a parent route. A route defines sub-routes via the `:sub-routes` keyword
 
 ``` clojure
 (defui NavBar ...)
