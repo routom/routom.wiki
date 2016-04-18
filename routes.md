@@ -23,7 +23,7 @@ Routes can have nested routes. Say you want to include a navigation bar for many
 
 ```
 
-
+The parent component is responsible for rendering the child route. Routom makes the child route available via React's `children` property which is accessible using `om/children`
 
 ``` clojure
 (defui NavBar
@@ -32,8 +32,8 @@ Routes can have nested routes. Say you want to include a navigation bar for many
   Object
   (render [this]
     ; render the nav bar here
-    (my-nav-bar-component)
-    ; render the child route(s)
-    (om/children this)
-))
+    (my-nav-bar-component
+      nil
+      ;render the child route(s)
+      (om/children this)))
 ```
